@@ -16,7 +16,7 @@ public blockchain test network — not just a local simulation.
 | CB.SC.U4CSE24730 |
 | CB.SC.U4CSE24528 |
 
-Department of Computer Science and Engineering
+Department of Computer Science and Engineering (Batch 2024)
 
 ---
 
