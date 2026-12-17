@@ -197,6 +197,18 @@ All applicant data is entirely fictional. CIBIL scores (700 / 620 / 598 /
 per the project brief. No "tier" label is exposed anywhere in the data or
 UI — the Risk Meter is the only signal the reviewing officer sees.
 
+## Tests
+
+```bash
+cd VeriCred-bank/VeriCred
+pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
+The tests render every page, score each applicant, run the forward / decline / reopen workflow against the
+local ledger, and check that the Polygon connector loads its contract and signs transactions offline. They work on
+a temporary copy of the data, and CI runs them on every pull request.
+
 ---
 
 ### Author
